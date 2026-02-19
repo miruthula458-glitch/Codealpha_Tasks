@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamil Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Music Player -->
+        <div class="player">
+            <div class="header">
+                <h1><i class="fas fa-music"></i> Tamil Music Player</h1>
+                <p>Total Songs: <span id="totalSongs">20</span></p>
+            </div>
+
+            <div class="album-cover">
+                <img id="cover" src="https://via.placeholder.com/300/14b8a6/ffffff?text=Tamil+Music" alt="Cover">
+            </div>
+
+            <div class="song-info">
+                <h2 id="title">Select a Song</h2>
+                <p id="artist">Artist Name</p>
+            </div>
+
+            <div class="progress-section">
+                <span id="current">0:00</span>
+                <div class="progress-bar" id="progressBar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <span id="total">0:00</span>
+            </div>
+
+            <div class="controls">
+                <button id="shuffle" title="Shuffle"><i class="fas fa-random"></i></button>
+                <button id="prev" title="Previous"><i class="fas fa-step-backward"></i></button>
+                <button id="play" class="play-btn" title="Play"><i class="fas fa-play"></i></button>
+                <button id="next" title="Next"><i class="fas fa-step-forward"></i></button>
+                <button id="repeat" title="Repeat"><i class="fas fa-redo"></i></button>
+            </div>
+
+            <div class="volume-section">
+                <i class="fas fa-volume-up" id="volIcon"></i>
+                <input type="range" id="volume" min="0" max="100" value="70">
+                <span id="volText">70%</span>
+            </div>
+
+            <button id="playlistBtn" class="playlist-btn">
+                <i class="fas fa-list"></i> Show Playlist
+            </button>
+        </div>
+
+        <!-- Playlist -->
+        <div class="playlist" id="playlist">
+            <h3><i class="fas fa-headphones"></i> Tamil Hits</h3>
+            <ul id="songList"></ul>
+        </div>
+    </div>
+
+    <audio id="audio"></audio>
+    <script src="script.js"></script>
+</body>
+</html>

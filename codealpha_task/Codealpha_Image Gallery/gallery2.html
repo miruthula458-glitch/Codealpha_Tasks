@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sleek Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Sleek Gallery</h1>
+        <div class="search-container">
+            <input type="text" id="search" placeholder="Search images...">
+        </div>
+    </header>
+
+    <nav class="filter-nav">
+        <button class="filter-btn active" data-filter="*">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="architecture">Architecture</button>
+        <button class="filter-btn" data-filter="people">People</button>
+    </nav>
+
+    <main class="gallery-grid" id="gallery">
+        <div class="card" data-category="nature">
+            <div class="card-image">
+                <img src="https://picsum.photos/400/300?random=20" alt="Forest landscape">
+            </div>
+            <div class="card-content">
+                <h3>Forest Trail</h3>
+                <p>Peaceful nature walk</p>
+            </div>
+        </div>
+
+        <div class="card" data-category="architecture">
+            <div class="card-image">
+                <img src="https://picsum.photos/400/300?random=21" alt="Modern building">
+            </div>
+            <div class="card-content">
+                <h3>Modern Tower</h3>
+                <p>Contemporary architecture</p>
+            </div>
+        </div>
+
+        <div class="card" data-category="people">
+            <div class="card-image">
+                <img src="https://picsum.photos/400/300?random=22" alt="Street photography">
+            </div>
+            <div class="card-content">
+                <h3>Street Life</h3>
+                <p>Urban photography</p>
+            </div>
+        </div>
+
+        <div class="card" data-category="nature">
+            <div class="card-image">
+                <img src="https://picsum.photos/400/300?random=23" alt="Mountain view">
+            </div>
+            <div class="card-content">
+                <h3>Mountain Range</h3>
+                <p>Majestic peaks</p>
+            </div>
+        </div>
+
+        <div class="card" data-category="architecture">
+            <div class="card-image">
+                <img src="https://picsum.photos/400/300?random=24" alt="Bridge design">
+            </div>
+            <div class="card-content">
+                <h3>Bridge Design</h3>
+                <p>Engineering marvel</p>
+            </div>
+        </div>
+
+        <div class="card" data-category="people">
+            <div class="card-image">
+                <img src="https://picsum.photos/400/300?random=25" alt="Portrait session">
+            </div>
+            <div class="card-content">
+                <h3>Portrait Art</h3>
+                <p>Creative expression</p>
+            </div>
+        </div>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-container">
+            <button class="close-btn" id="closeBtn">&times;</button>
+            <button class="nav-btn prev-btn" id="prevBtn">&#8249;</button>
+            <img id="lightboxImage" src="" alt="">
+            <button class="nav-btn next-btn" id="nextBtn">&#8250;</button>
+            <div class="image-info">
+                <h3 id="imageTitle"></h3>
+                <p id="imageDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
